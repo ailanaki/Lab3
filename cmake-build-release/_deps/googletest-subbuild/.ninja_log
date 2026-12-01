@@ -1,0 +1,21 @@
+# ninja log v5
+0	51	7878402327258157	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	489d1de57417c3e2
+0	51	7878402327258157	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	489d1de57417c3e2
+51	2056	7878402347316765	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	497d0841e69ced45
+51	2056	7878402347316765	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	497d0841e69ced45
+2056	2099	7878402347748486	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	9e88b3b49cb282b5
+2056	2099	7878402347748486	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	9e88b3b49cb282b5
+2099	2145	7878402348200883	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	b8a1c7b3013bdce8
+2099	2145	7878402348200883	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	b8a1c7b3013bdce8
+2145	2192	7878402348670799	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	5868ffc8a8101eef
+2145	2192	7878402348670799	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	5868ffc8a8101eef
+2192	2238	7878402349130322	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	94dbb9a2979c8819
+2192	2238	7878402349130322	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	94dbb9a2979c8819
+2238	2284	7878402349597384	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	f223cb4866c8c0ba
+2238	2284	7878402349597384	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	f223cb4866c8c0ba
+2285	2330	7878402350044569	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	8c25558795862b4c
+2285	2330	7878402350044569	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	8c25558795862b4c
+2330	2392	7878402350673257	CMakeFiles/googletest-populate-complete	260a3ffb3db2432f
+2330	2392	7878402350673257	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	260a3ffb3db2432f
+2330	2392	7878402350673257	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	260a3ffb3db2432f
+2330	2392	7878402350673257	C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	260a3ffb3db2432f

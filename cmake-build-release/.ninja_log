@@ -1,0 +1,13 @@
+# ninja log v5
+11	783	7878402392092779	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	b8ed2d0ddfb75db4
+1	1076	7878402395000573	CMakeFiles/Tests.dir/tests/test.cpp.obj	8f03c369621454df
+6	2849	7878402412666981	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	3c7aca5f675756c6
+2849	2899	7878402413235645	lib/gtest.lib	b0620495e8dec362
+2900	2931	7878402413589597	lib/gtest_main.lib	4740f8da2d661e2e
+2932	3124	7878402415504451	Tests.exe	a4bff81647abf4b1
+2932	3124	7878402415504451	Tests[1]_tests.cmake	a4bff81647abf4b1
+2932	3124	7878402415504451	C:/Users/79371/source/repos/Lab3/cmake-build-release/Tests[1]_tests.cmake	a4bff81647abf4b1
+1	665	7879219438090625	CMakeFiles/Main.dir/src/main.cpp.obj	6499ff21987a6416
+666	764	7879219438990626	Main.exe	85eca92d00142e03
+0	693	7879226933707815	CMakeFiles/Main.dir/src/main.cpp.obj	6499ff21987a6416
+693	783	7879226934515319	Main.exe	85eca92d00142e03

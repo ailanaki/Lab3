@@ -1,0 +1,3 @@
+C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/79371/source/repos/Lab3/cmake-build-release/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir
